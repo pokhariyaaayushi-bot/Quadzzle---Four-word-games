@@ -1,0 +1,8 @@
+python
+puzzle
+anagram
+developer
+logic
+keyboard
+computer
+programming
