@@ -22,6 +22,4 @@
    - Decode words encrypted with a Caesar cipher.
    - Train your logic and decoding skills.
 
----
 
-## 📂 Project Structure
